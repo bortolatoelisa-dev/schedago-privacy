@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — SchedaGo</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #1cdb6e;
+    --green-dark: #12924a;
+    --bg: #080908;
+    --surface: #111311;
+    --border: rgba(255,255,255,0.07);
+    --text: #f0f0ee;
+    --muted: rgba(240,240,238,0.45);
+    --muted2: rgba(240,240,238,0.25);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Header */
+  header {
+    padding: 48px 24px 40px;
+    max-width: 720px;
+    margin: 0 auto;
+    border-bottom: 0.5px solid var(--border);
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 36px;
+  }
+
+  .logo-mark {
+    width: 44px; height: 44px;
+    background: linear-gradient(135deg, var(--green), var(--green-dark));
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    box-shadow: 0 0 20px rgba(28,219,110,0.3);
+  }
+
+  .logo-name {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: var(--text);
+  }
+
+  h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: clamp(42px, 8vw, 64px);
+    line-height: 1;
+    letter-spacing: -0.5px;
+    color: var(--text);
+    margin-bottom: 12px;
+  }
+
+  h1 span { color: var(--green); }
+
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 500;
+    letter-spacing: 0.3px;
+  }
+
+  /* Content */
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+
+  .intro {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-left: 3px solid var(--green);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 48px;
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  .intro strong { color: var(--text); font-weight: 600; }
+
+  section {
+    margin-bottom: 48px;
+  }
+
+  h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+    color: var(--text);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  h2::before {
+    content: '';
+    display: inline-block;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    flex-shrink: 0;
+    box-shadow: 0 0 8px rgba(28,219,110,0.6);
+  }
+
+  p { color: var(--muted); margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    list-style: none;
+    margin: 10px 0 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  ul li {
+    color: var(--muted);
+    padding-left: 18px;
+    position: relative;
+  }
+
+  ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-size: 12px;
+    top: 2px;
+  }
+
+  strong { color: var(--text); font-weight: 600; }
+
+  .card {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 16px 0;
+  }
+
+  .card-title {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: var(--green);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .card p { margin: 0; font-size: 14px; }
+
+  .divider {
+    height: 0.5px;
+    background: var(--border);
+    margin: 0 0 48px;
+  }
+
+  /* Contact */
+  .contact-box {
+    background: linear-gradient(135deg, rgba(28,219,110,0.08), rgba(18,146,74,0.04));
+    border: 0.5px solid rgba(28,219,110,0.2);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+  }
+
+  .contact-box h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    font-size: 22px;
+    color: var(--text);
+    margin-bottom: 8px;
+  }
+
+  .contact-box p { font-size: 14px; margin-bottom: 16px; }
+
+  .contact-box a {
+    display: inline-block;
+    background: var(--green);
+    color: #000;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 10px 24px;
+    border-radius: 100px;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+  }
+
+  /* Footer */
+  footer {
+    border-top: 0.5px solid var(--border);
+    padding: 24px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted2);
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 38px; }
+    h2 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-mark">💪</div>
+    <span class="logo-name">SCHEDAGO</span>
+  </div>
+  <h1>Privacy<br><span>Policy.</span></h1>
+  <p class="meta">Ultimo aggiornamento: 20 marzo 2026 &nbsp;·&nbsp; Versione 1.0</p>
+</header>
+
+<main>
+
+  <div class="intro">
+    <strong>In sintesi:</strong> SchedaGo raccoglie solo i dati strettamente necessari al funzionamento dell'app. Non vendiamo i tuoi dati a nessuno. Non mostriamo pubblicità. Puoi eliminare il tuo account e tutti i tuoi dati in qualsiasi momento.
+  </div>
+
+  <section>
+    <h2>Chi siamo</h2>
+    <p>SchedaGo è un'applicazione iOS per la gestione delle schede di allenamento, sviluppata da <strong>Elisa Bortolato</strong> (di seguito "noi" o "il Titolare").</p>
+    <p>Per qualsiasi domanda sulla privacy: <strong>privacy@schedago.app</strong></p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2>Dati che raccogliamo</h2>
+
+    <div class="card">
+      <div class="card-title">Account</div>
+      <p>Email e password (gestite da Firebase Authentication). La password è cifrata e non è mai accessibile a noi.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Dati di allenamento</div>
+      <p>Schede, esercizi, sessioni di allenamento, pesi registrati, note personali. Salvati sul tuo account Firebase e accessibili solo da te.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Abbonamento</div>
+      <p>Stato dell'abbonamento gestito da RevenueCat. Non abbiamo accesso ai dati della tua carta di credito — i pagamenti sono gestiti interamente da Apple.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Dati diagnostici</div>
+      <p>Report di crash anonimi tramite Firebase Crashlytics, per migliorare la stabilità dell'app. Nessuna informazione personale è inclusa.</p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2>Come usiamo i tuoi dati</h2>
+    <p>Utilizziamo i tuoi dati esclusivamente per:</p>
+    <ul>
+      <li>Fornire e migliorare il servizio SchedaGo</li>
+      <li>Sincronizzare i tuoi allenamenti tra dispositivi</li>
+      <li>Gestire il tuo abbonamento e la fatturazione (tramite Apple)</li>
+      <li>Identificare e correggere bug (Crashlytics)</li>
+      <li>Inviarti notifiche di promemoria (solo se attivate da te)</li>
+    </ul>
+    <p><strong>Non utilizziamo mai i tuoi dati per pubblicità.</strong></p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2>Condivisione con terze parti</h2>
+    <p>I tuoi dati non vengono venduti né ceduti a terzi. Lavoriamo con i seguenti fornitori di servizi tecnici:</p>
+    <ul>
+      <li><strong>Google Firebase</strong> — autenticazione e database (Google LLC, USA). <a href="https://firebase.google.com/support/privacy" style="color: var(--green);">Privacy Policy</a></li>
+      <li><strong>RevenueCat</strong> — gestione abbonamenti (RevenueCat Inc., USA). <a href="https://www.revenuecat.com/privacy" style="color: var(--green);">Privacy Policy</a></li>
+      <li><strong>Apple Inc.</strong> — pagamenti in-app, TestFlight, distribuzione App Store.</li>
+    </ul>
+    <p>Tutti i fornitori trattano i dati in conformità con il GDPR e le normative applicabili.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2>I tuoi diritti (GDPR)</h2>
+    <p>Se sei residente nell'Unione Europea, hai diritto a:</p>
+    <ul>
+      <li><strong>Accesso</strong> — ricevere una copia dei tuoi dati personali</li>
+      <li><strong>Rettifica</strong> — correggere dati inesatti</li>
+      <li><strong>Cancellazione</strong> — eliminare il tuo account e tutti i dati associati</li>
+      <li><strong>Portabilità</strong> — esportare i tuoi dati in formato leggibile</li>
+      <li><strong>Opposizione</strong> — opporti al trattamento dei tuoi dati</li>
+    </ul>
+    <p>Puoi esercitare questi diritti direttamente dall'app (Profilo → Impostazioni) o contattandoci a <strong>privacy@schedago.app</strong>.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2>Sicurezza</h2>
+    <p>I tuoi dati sono protetti da:</p>
+    <ul>
+      <li>Cifratura in transito (HTTPS/TLS)</li>
+      <li>Cifratura a riposo su Firebase</li>
+      <li>Accesso ai dati limitato al solo utente autenticato (Firebase Security Rules)</li>
+      <li>Nessun accesso da parte nostra ai tuoi dati di allenamento</li>
+    </ul>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2>Minori</h2>
+    <p>SchedaGo non è destinata a utenti di età inferiore ai 13 anni. Non raccogliamo consapevolmente dati personali di minori. Se sei genitore e ritieni che tuo figlio abbia creato un account, contattaci per eliminarlo.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <h2>Modifiche a questa policy</h2>
+    <p>Potremmo aggiornare questa Privacy Policy occasionalmente. In caso di modifiche sostanziali, ti informeremo tramite notifica nell'app o via email. La data in cima indica l'ultima revisione.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <div class="contact-box">
+    <h3>Hai domande?</h3>
+    <p>Siamo qui per risponderti. Scriviamo in italiano.</p>
+    <a href="mailto:privacy@schedago.app">privacy@schedago.app</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 SchedaGo · Elisa Bortolato · Tutti i diritti riservati</p>
+  <p style="margin-top: 6px;">App disponibile su App Store · Versione 1.0</p>
+</footer>
+
+</body>
+</html>
